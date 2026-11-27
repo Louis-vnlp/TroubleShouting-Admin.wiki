@@ -10,8 +10,9 @@
 
 - Il est possible de reproduire le bug sur la simulation GNS3 grâce au commandes suivantes : 
   1. Démarrer tous les appareils sur le réseau. 
-  2. Lancer le serveur DHCP grâce à la commande ```dhcpd -d``` dans le répertoire /etc/dhcp . 
-  3. Lancer le serveur DNS grâce à la commande ```named -g```dans le répertoire /etc/bind . 
+  2. Lancer le serveur DHCP en rentrant la commande ```dhcpd``` dans le serveur DHCP. 
+  3. Lancer le serveur DNS en rentrant la commande ```named```dans le resolver.
+  4. Lancer le serveur SOA en rentrant la commande ```named``` dans le serveur SOA.
 
 Toute l'infrastructure se trouve sur le réseau 192.168.0.0/24
 
